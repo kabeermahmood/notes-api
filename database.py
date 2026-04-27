@@ -2,7 +2,7 @@ from sqlalchemy import create_engine
 from sqlalchemy.orm import declarative_base, sessionmaker
 
 # Connection string for your local Docker PostgreSQL instance
-SQLALCHEMY_DATABASE_URL = "postgresql://postgres:password@404/learning"
+SQLALCHEMY_DATABASE_URL = "postgresql://postgres:password@localhost:5432/learning"
 
 # The engine is responsible for establishing the connection
 engine = create_engine(SQLALCHEMY_DATABASE_URL)
